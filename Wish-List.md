@@ -8,3 +8,4 @@ This is a wish list of all the features and styling I want to build into this ap
 * When the moderator signs in, they would be able to view pending new submissions and approve or deny them
 * What if instead of entering addresses of bathrooms, users had to locate them using Google Maps? Then we could have a place name that is consistent with the name Google Maps has, and we could simply have the latitude and longitude, and wouldn't have to look them up by address...
 * On the homepage, I want the header to be a map with markers for every bathroom listed. Clicking on the marker will take the user to that entry.
+* Users should be able to find places based on their current location ("near me")
