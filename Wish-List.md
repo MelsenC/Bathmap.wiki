@@ -13,3 +13,5 @@ This is a wish list of all the features and styling I want to build into this ap
 * Provide way for users to keep track of which bathrooms they've rated on their homepage, possibly as an incentive for users to rate more bathrooms!
 * Give a link to Google Directions for each place
 * include a composite rating for each place - see <a href="http://www.thefirehoseproject.com/comments/2070">http://www.thefirehoseproject.com/comments/2070</a>
+* move "add a bathroom" so that it is always visible?
+* make header sticky
